@@ -1,0 +1,9 @@
+[project]
+name = "kalman-numpy"
+version = "0.1.0"
+description = "Constant-velocity Kalman filter, RTS smoother and EM noise fit in NumPy, checked against exact joint-Gaussian log-likelihoods"
+requires-python = ">=3.9"
+dependencies = ["numpy", "matplotlib"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
