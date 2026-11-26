@@ -1,0 +1,44 @@
+{
+  "straight_run": {
+    "rmse_raw": 1.3880806295439616,
+    "rmse_filter": 0.9290151275966559,
+    "rmse_smoother": 0.5146609180762202,
+    "rmse_filter_xy": [
+      0.6696910997377181,
+      0.6438811522598844
+    ],
+    "rmse_smoother_xy": [
+      0.31803201683036975,
+      0.40463748821119533
+    ],
+    "nis_mean": 1.910315398263321,
+    "loglik": -999.4818992700945
+  },
+  "maneuver_run": {
+    "rmse_filter_before_kick": 0.9760939145512236,
+    "rmse_filter_after_kick": 0.9116838703302066,
+    "rmse_smoother_after_kick": 0.5403746749200826
+  },
+  "em_fit": {
+    "iters": 40,
+    "ll_start": -1498.735909488826,
+    "ll_end": -987.5456131932466,
+    "monotone": true,
+    "q_learned_vel_diag": [
+      0.020519528497339026,
+      0.01871568173921253
+    ],
+    "q_true_vel_diag": [
+      0.02,
+      0.02
+    ],
+    "r_learned_diag": [
+      0.7862545924036055,
+      0.815426877809779
+    ],
+    "r_true": 1.0,
+    "rmse_filter_learned": 0.9249648413622102,
+    "rmse_smoother_learned": 0.5662404144849839,
+    "nis_mean_learned": 1.9192482520724798
+  }
+}
